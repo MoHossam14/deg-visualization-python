@@ -9,3 +9,8 @@ Generates publication-ready Volcano Plot and Heatmap figures from differential e
 
 ## Usage
 Run: python scripts/make_plots.py
+
+## PCA Plot
+- Script: scripts/make_pca.py
+- Input: data/expression_matrix.csv
+- Output: plots/pca_plot.png
